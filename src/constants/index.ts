@@ -50,20 +50,17 @@ export const navLinks: TNavLink[] = [
 ];
 
 const services: TService[] = [
+  
   {
-    title: "Web Developer",
-    icon: web,
-  },
-  {
-    title: "React Native Developer",
+    title: "Frontend Developer NEXT JS",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "Backend Developer STRAPI",
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "My SQL",
     icon: creator,
   },
 ];
